@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <marker id="arr1" markerWidth="8" markerHeight="6" refX="6" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#38bdf8"/>
+    </marker>
+    <marker id="arr2" markerWidth="8" markerHeight="6" refX="2" refY="3" orient="auto">
+      <polygon points="8 0, 0 3, 8 6" fill="#1e40af"/>
+    </marker>
+  </defs>
+  <!-- Top arc - light cyan blue, clockwise flow -->
+  <path d="M 10 32 A 22 22 0 0 1 54 32" stroke="#38bdf8" stroke-width="5.5" fill="none" stroke-linecap="round" marker-end="url(#arr1)"/>
+  <!-- Bottom arc - dark navy, counter-clockwise flow -->
+  <path d="M 54 32 A 22 22 0 0 1 10 32" stroke="#1e40af" stroke-width="5.5" fill="none" stroke-linecap="round" marker-end="url(#arr2)"/>
+  <!-- Inner dark circle -->
+  <circle cx="32" cy="32" r="12" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <!-- S/ Peruvian Soles symbol -->
+  <text x="32" y="36" text-anchor="middle" fill="white" font-family="system-ui, Arial, sans-serif" font-size="12" font-weight="bold">S/</text>
+</svg>
